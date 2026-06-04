@@ -37,7 +37,32 @@ export default function Contact() {
         <div style={{ maxWidth: '520px', margin: '0 auto', textAlign: 'left', padding: '0 20px', width: '100%' }}>
             <h1>Contact Me</h1>
             <p style={{ color: 'var(--text)' }}>Fill out the required verification inputs below to broadcast formal communication hooks.</p>
-            
+
+            <div style={{ 
+                background: 'var(--code-bg)', 
+                padding: '20px', 
+                borderRadius: '8px', 
+                border: '1px solid var(--border)',
+                marginTop: '20px',
+                marginBottom: '25px',
+                fontSize: '15px',
+                lineHeight: '1.6'
+            }}>
+                <h3 style={{ marginTop: 0, marginBottom: '15px', color: 'var(--text-h)' }}>My Direct Contact</h3>
+                <div style={{ marginBottom: '8px' }}>
+                    <strong>📍 Address:</strong> Toronto, Ontario, Canada
+                </div>
+                <div style={{ marginBottom: '8px' }}>
+                    <strong>📧 Email:</strong> <a href="mailto:alex.pham@gmail.com" style={{ color: 'var(--accent)', textDecoration: 'none' }}>alex.pham@gmail.com</a>
+                </div>
+                <div style={{ marginBottom: '8px' }}>
+                    <strong>📞 Phone:</strong> +1 416 123 4567
+                </div>
+                <div>
+                    <strong>🌐 GitHub:</strong> <a href="https://github.com/Quoc-Thiet19" target="_blank" rel="noreferrer" style={{ color: 'var(--accent)', textDecoration: 'none' }}>github.com/Quoc-Thiet19</a>
+                </div>
+            </div>
+
             <form onSubmit={handleSubmitAction} style={{ display: 'flex', flexDirection: 'column', gap: '15px', marginTop: '25px' }}>
                 
                 {/* Dual Column Configuration for Names */}
